@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="pageTitle">Öğrenci Bütçe Takipçisi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="lang-switch">
+        <button type="button" id="lang-tr">TR</button>
+        <button type="button" id="lang-en">EN</button>
+        <br><br>
+      </div>
+      <h1 data-i18n="heading">Bütçe &amp; Gider Takipçisi</h1>
+      <p data-i18n="subtitle">Aylık bütçeni ve harcamalarını tek ekranda takip et.</p>
+    </header>
+
+    <section class="summary-grid">
+      <div class="card">
+        <span data-i18n="budgetLabel">Aylık Bütçe</span><b>:</b>
+        <br>
+        <strong id="budget-display">0,00 ₺</strong>
+      </div>
+      <div class="card">
+        <span data-i18n="expenseLabel">Toplam Harcama</span><b>:</b>
+        <br>
+        <strong id="expense-display">0,00 ₺</strong>
+      </div>
+      <div class="card">
+        <span data-i18n="remainingLabel">Kalan Bütçe</span><b>:</b>
+        <br>
+        <strong id="remaining-display">0,00 ₺</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 data-i18n="budgetTitle">Bütçe Belirle</h2>
+      <form id="budget-form" class="inline-form">
+        <input
+          type="number"
+          id="budget-input"
+          data-i18n-placeholder="budgetPlaceholder"
+          placeholder="Örn: 5000"
+          min="0"
+          step="0.01"
+          required
+        />
+        <button type="submit" data-i18n="saveBtn">Kaydet</button>
+      </form>
+      <br>
+      <button type="button" id="reset-btn" data-i18n="resetBtn">Tümünü Sıfırla</button>
+    </section>
+
+    <section class="panel">
+      <h2 data-i18n="addExpenseTitle">Yeni Harcama Ekle</h2>
+      <form id="expense-form" class="expense-form">
+        <input
+          type="text"
+          id="title-input"
+          data-i18n-placeholder="titlePlaceholder"
+          placeholder="Açıklama (örn. Öğle yemeği)"
+          required
+        />
+        <input
+          type="number"
+          id="amount-input"
+          data-i18n-placeholder="amountPlaceholder"
+          placeholder="Tutar (₺)"
+          min="0.01"
+          step="0.01"
+          required
+        />
+        <select id="category-input">
+          <option value="Food" data-i18n="catFood">Yemek</option>
+          <option value="Transport" data-i18n="catTransport">Ulaşım</option>
+          <option value="School" data-i18n="catSchool">Kırtasiye / Okul</option>
+          <option value="Other" data-i18n="catOther">Diğer</option>
+        </select>
+        <button type="submit" data-i18n="addBtn">Ekle</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2 data-i18n="expensesTitle">Harcamalar</h2>
+      <ul id="expense-list" class="expense-list">
+        <li class="empty-state" data-i18n="emptyExpenses">Henüz harcama eklenmedi.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
