@@ -5,7 +5,9 @@ Aylık bütçe ve günlük harcamaları takip etmek için HTML, CSS ve Vanilla J
 A lightweight, bilingual (TR/EN) web application built with HTML, CSS, and Vanilla JavaScript to track monthly budgets and daily expenses.
 
 ---
+## Canlı Demo / Live Demo
 
+- **Uygulama / Live App:** https://ixxeetr.github.io/butce-takip-student-budget-tracker/
 ## Özellikler / Features
 
 - **Aylık Bütçe Yönetimi / Monthly Budget Management:** Bütçe belirleme ve kalan bakiyeyi anlık takip etme.
@@ -24,4 +26,4 @@ A lightweight, bilingual (TR/EN) web application built with HTML, CSS, and Vanil
 
 1. Depoyu bilgisayarına indir veya klonla / Clone or download the repository:
    ```bash
-   git clone [https://github.com/iXxEeTR/butce-takip-student-budget-tracker.git](https://github.com/iXxEeTR/butce-takip-student-budget-trackergit)
+   git clone [https://github.com/iXxEeTR/butce-takip-student-budget-tracker.git](https://github.com/iXxEeTR/butce-takip-student-budget-tracker.git)
